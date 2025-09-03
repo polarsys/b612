@@ -8,6 +8,8 @@ Main characteristics are:
 - Respect the primitives of the different letters
 - Harmonize the forms and their spacing
 
+![sample](https://raw.githubusercontent.com/polarsys/b612/refs/heads/master/docs/sample.png)
+
 ## The genesis of PolarSys B612
 
 In 2010, Airbus initiated a research collaboration with [ENAC](http://www.enac.fr) and [Université de Toulouse III](http://www.univ-tlse3.fr/) on a prospective study to define and validate an “Aeronautical Font”: the challenge was to improve the display of information on the cockpit screens, in particular in terms of legibility and comfort of reading, and to optimize the overall homogeneity of the cockpit.
